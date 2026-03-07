@@ -30,10 +30,9 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.1 }}
         >
-          AI Solutions for{" "}
-          <span className="gradient-text">Fintech</span>
+          Building Smarter Systems,{" "}
           <br />
-          Compliance
+          <span className="gradient-text">Powered by AI</span>
         </motion.h1>
 
         <motion.p
