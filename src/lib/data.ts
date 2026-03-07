@@ -68,7 +68,7 @@ export const skills: Skill[] = [
 ];
 
 export const socialLinks = {
-  email: "hadiademi@example.com",
-  linkedin: "https://linkedin.com/in/hadiademi",
-  github: "https://github.com/hadiademi",
+  email: "hadiademi55@gmail.com",
+  linkedin: "https://www.linkedin.com/in/hadi-ademi-5b2b8a253/",
+  github: "https://github.com/Hadiademi",
 };
